@@ -1,7 +1,7 @@
 # Pisi
 
 Beležke v slogu OneNote (Beležka → Sekcija → Stran, urejevalnik Tiptap) in ob njih še Kešiii
-(gospodinjstvo: kje je kaj shranjeno), Nabava, Projekti, iskanje, značke in koš.
+(gospodinjstvo: kje je kaj shranjeno), Nabava, Projekti, Posodil sem, iskanje, značke in koš.
 Next.js 16 (App Router) + React 19 + TypeScript + Tailwind v4 + `@supabase/ssr`.
 
 ## Ukazi
@@ -17,7 +17,7 @@ odstranjeno: Pisi teče na Vercelu. Ne registriraj ga znova brez izrecne zahteve
 
 ## Struktura
 
-- `src/app/(app)/…`: strani za prijavljene (`belezke`, `kesiii`, `nabava`, `projekti`, `iskanje`,
+- `src/app/(app)/…`: strani za prijavljene (`belezke`, `kesiii`, `nabava`, `projekti`, `posodil-sem`, `iskanje`,
   `znacke`, `kos`, `nastavitve`); `login`, `registracija` sta zunaj.
 - `src/actions/`: server actions. `src/lib/data/`: branje iz baze. `src/lib/supabase/`: klienti
   (`client.ts`, `server.ts`, `middleware.ts`). `src/proxy.ts`: osveževanje seje (Next 16 proxy).

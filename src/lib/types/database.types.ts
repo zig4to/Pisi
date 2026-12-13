@@ -355,6 +355,36 @@ export type Database = {
           price?: number | null;
         };
       };
+      pisi_posojeno: {
+        Relationships: [];
+        Row: {
+          id: string;
+          user_id: string;
+          name: string;
+          borrower: string;
+          note: string;
+          lent_on: string;
+          returned_at: string | null;
+          created_at: string;
+          updated_at: string;
+        };
+        Insert: {
+          id?: string;
+          user_id?: string;
+          name: string;
+          borrower: string;
+          note?: string;
+          lent_on?: string;
+          returned_at?: string | null;
+        };
+        Update: {
+          name?: string;
+          borrower?: string;
+          note?: string;
+          lent_on?: string;
+          returned_at?: string | null;
+        };
+      };
       pisi_projects: {
         Relationships: [];
         Row: {
@@ -533,6 +563,8 @@ export type KesiiiMove = KesiiiTables["pisi_kesiii_item_moves"]["Row"];
 
 export type NabavaCategory = Database["public"]["Tables"]["pisi_nabava_categories"]["Row"];
 export type NabavaItem = Database["public"]["Tables"]["pisi_nabava_items"]["Row"];
+
+export type LentItem = Database["public"]["Tables"]["pisi_posojeno"]["Row"];
 
 export type Project = Database["public"]["Tables"]["pisi_projects"]["Row"];
 export type ProjectEntry = Database["public"]["Tables"]["pisi_project_entries"]["Row"];
