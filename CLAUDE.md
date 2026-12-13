@@ -9,13 +9,11 @@ Next.js 16 (App Router) + React 19 + TypeScript + Tailwind v4 + `@supabase/ssr`.
 - `npm run dev`: dev strežnik na portu **3001**. `npm run build`, `npm run lint`.
 - Deploy: Vercel (`https://pisi-omega.vercel.app/`).
 
-## Produkcijski strežnik na tem računalniku
+## Lokalni produkcijski strežnik (izklopljen)
 
-Opravilo Task Schedulerja **"Pisi produkcija"** ob prijavi v Windows zažene
-`scripts/start-prod.ps1`: ta naredi `npm run build`, če je koda novejša od builda, in zažene
-`next start` na portu **3001** (dnevnik `scripts/start-prod.log`). Ko teče, je port 3001 zaseden,
-zato se `npm run dev` ne more zagnati. Po spremembi kode ga ustavi in znova poženi
-(`Start-ScheduledTask "Pisi produkcija"`), sicer teče stara koda.
+`scripts/start-prod.ps1` (build po potrebi + `next start` na portu 3001) in `scripts/install-autostart.ps1`
+(opravilo "Pisi produkcija" ob prijavi) ostajata v repozitoriju, opravilo pa je bilo 13. 12. 2026
+odstranjeno: Pisi teče na Vercelu. Ne registriraj ga znova brez izrecne zahteve.
 
 ## Struktura
 
